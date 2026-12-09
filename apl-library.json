@@ -1,20 +1,20 @@
 {
-  "name": "pyemvue",
-  "package": "pyemvue",
-  "version": "1.0.0",
-  "title": "مكتبة pyemvue — مكتبة pyemvue للغة APL للغة APL",
-  "description": "مكتبة pyemvue للغة APL. كلمات عربية للغة APL تلف حزمة pyemvue.",
-  "entry": "pyemvue_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyemvue"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyemvue"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyemvue"
+ "name": "pyemvue",
+ "package": "pyemvue",
+ "version": "1.0.0",
+ "title": "مكتبة pyemvue للغة APL",
+ "description": "مكتبة pyemvue للغة APL. كلمات عربية للغة APL تلف حزمة pyemvue.",
+ "entry": "pyemvue_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyemvue"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyemvue"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyemvue"
 }
